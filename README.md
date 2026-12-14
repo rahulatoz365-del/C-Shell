@@ -123,21 +123,29 @@ In C, reading arbitrary-length user input safely requires dynamic heap allocatio
 
 ### Compilation & Execution
 
-1. **Clone the repository** (or save the source file as `main.c`):
+1. **Clone the repository**:
    ```bash
-   git clone [https://github.com/your-username/lsh-shell.git](https://github.com/your-username/lsh-shell.git)
-   cd lsh-shell
+   git clone https://github.com/rahulatoz365-del/C-Shell.git
+   cd C-Shell
    ```
 
-2. **Compile the source code**:
+2. **Compile the source code** (using the provided `Makefile`):
    ```bash
-   gcc -Wall -Wextra -pedantic -std=c99 -D_POSIX_C_SOURCE=200809L main.c -o lsh
+   make
    ```
-   *(Note: `-D_POSIX_C_SOURCE=200809L` exposes the POSIX `getline()` declaration when compiling with strict `-std=c99` flags).*
+   For a debug build with AddressSanitizer and UndefinedBehaviorSanitizer:
+   ```bash
+   make debug
+   ```
+   *(The `Makefile` uses `-std=c11 -D_POSIX_C_SOURCE=200809L` and enables strict warnings.)*
 
 3. **Run the shell**:
    ```bash
    ./lsh
+   ```
+   Or run the debug build:
+   ```bash
+   ./lsh_debug
    ```
 
 ## Usage & Interactive Session
