@@ -1,9 +1,11 @@
 # LSH — Modular POSIX Unix Shell in C
 
-[https://img.shields.io/badge/Language-C11%2FPOSIX-00599C?style=flat-square&logo=c&logoColor=white]
-[https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20WSL-FCC624?style=flat-square&logo=linux&logoColor=black]
-[https://img.shields.io/badge/Compiler-GCC%20%7C%20Clang-success?style=flat-square]
-[https://img.shields.io/badge/Sanitizers-ASan%20%2B%20UBSan-brightgreen?style=flat-square]
+<p>
+  <img src="https://img.shields.io/badge/Language-C11%2FPOSIX-00599C?style=flat-square&logo=c&logoColor=white" alt="Language" />
+  <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20WSL-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Platform" />
+  <img src="https://img.shields.io/badge/Compiler-GCC%20%7C%20Clang-success?style=flat-square" alt="Compiler" />
+  <img src="https://img.shields.io/badge/Sanitizers-ASan%20%2B%20UBSan-brightgreen?style=flat-square" alt="Sanitizers" />
+</p>
 
 **LSH (Lightweight Shell)** is a modular, POSIX-compliant Unix shell written in strict C11 with zero external dependencies (no GNU Readline). Built to demonstrate real operating systems and compiler fundamentals, it implements a finite-state lexer, recursive-descent AST parser, variable and wildcard expansion, multi-stage pipelines, file descriptor redirection, POSIX signal handling, process-group job control, a raw-mode `termios` line editor with history and `Tab` completion, and an automated ASan/UBSan safety test suite.
 
